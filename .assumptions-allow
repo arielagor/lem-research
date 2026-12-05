@@ -1,0 +1,5 @@
+# Assumptions registry carve-outs (~/.claude/registry; plan 2026-12-04, Wave 4).
+# Format: glob | reason | until YYYY-MM-DD  or  glob | reason | frozen
+agents/llm.mjs | published study (Zenodo DOI); the pinned model ids are part of the reproducible record | frozen
+metrics/judge.mjs | published study (Zenodo DOI); the pinned model ids are part of the reproducible record | frozen
+scripts/redteam.mjs | published study (Zenodo DOI); the pinned model ids are part of the reproducible record | frozen
